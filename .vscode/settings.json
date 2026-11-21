@@ -42,13 +42,24 @@
                 PYTHON / PYLANCE
     =========================================================
   */
-  "python.languageServer": "None",
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.languageServer": "Pylance",
   "python.pyrefly.typeCheckingMode": "default",
   "python.envFile": "${workspaceFolder}/.env",
   "python.terminal.useEnvFile": true,
   "python.analysis.importFormat": "relative",
+  "python.analysis.autoIndent": true,
   "python.terminal.activateEnvInCurrentTerminal": false,
   "python.terminal.activateEnvironment": false,
+  "python.analysis.typeCheckingMode": "standard",
+  "python.analysis.autoFormatStrings": true,
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.completeFunctionParens": true,
+  "python.analysis.inlayHints.callArgumentNames": "partial",
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.variableTypes": true,
+  "python.analysis.supportDocstringTemplate": true,
+  "python.analysis.renameInDocstrings": true,
   // The following Pylance configurations are commented out because Pyrefly is used.
   // Note: Pyrefly's rules, diagnostic severity overrides, and project-level file inclusions/exclusions
   // should be configured in `pyrefly.toml` or `pyproject.toml` (under `[tool.pyrefly]`).
@@ -172,6 +183,7 @@
     "notebook.source.fixAll.ruff": "explicit",
     "notebook.source.organizeimports.ruff": "explicit",
   },
+  "notebook.defaultFormatter": "charliermarsh.ruff",
   /*
     =========================================================
                   FORMATTER
@@ -253,6 +265,7 @@
                   EDITOR Settings
     =========================================================
   */
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
   "workbench.secondarySideBar.showLabels": false,
   // Bonus: remove VS Code “confusing behavior
   "editor.suggest.showSnippets": true,
@@ -455,6 +468,8 @@
   "terminal.integrated.copyOnSelection": true,
   "terminal.integrated.cursorStyle": "line",
   "terminal.integrated.hideOnStartup": "always",
+  "terminal.integrated.cursorStyleInactive": "line",
+  "terminal.integrated.defaultProfile.osx": "zsh",
   /*
     =========================================================
                   GIT
@@ -535,7 +550,18 @@
   "telemetry.feedback.enabled": false,
   "telemetry.editStats.enabled": false,
   "telemetry.editStats.showStatusBar": false,
-  "python.analysis.typeCheckingMode": "off",
+  "telemetry.telemetryLevel": "off",
+  "extensions.autoUpdate": "off",
+  "update.mode": "manual",
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "python": false
+  },
+  "chat.viewSessions.orientation": "stacked",
   /*
     =========================================================
                 WINDOWS SETTINGS
